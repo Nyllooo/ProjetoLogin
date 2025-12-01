@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+
+  <!-- REMIXICONS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css">
+
+  <!-- CSS -->
+
+  <link rel="stylesheet" href="assets/css/login.css">
+
+  <!-- JS -->
+  <script src="assets/js/mostrarSenha.js" defer></script>
+  <script src="assets/js/login.js" defer></script>
+
+  <title>Login | Minha Aplicação</title>
+</head>
+
+<body>
+  <main class="login">
+    <img src="assets/images/fundologin.jpg" alt="Imagem de fundo do login" class="login__img">
+
+    <form class="login__form" id="loginForm" autocomplete="on" novalidate>
+      <h1 class="login__title">Acessar Conta</h1>
+
+      <div class="login__content">
+
+        <!-- CAMPO DE EMAIL -->
+        <div class="login__box">
+          <i class="ri-user-3-line login__icon" aria-hidden="true"></i>
+
+          <div class="login__box-input">
+            <input 
+              type="email" 
+              id="login-email" 
+              name="email" 
+              class="login__input" 
+              required 
+              placeholder=" " 
+              autocomplete="email"
+              aria-label="E-mail"
+            >
+            <label for="login-email" class="login__label">E-mail</label>
+          </div>
+        </div>
+
+        <!-- CAMPO DE SENHA -->
+        <div class="login__box">
+          <i class="ri-lock-2-line login__icon" aria-hidden="true"></i>
+
+          <div class="login__box-input">
+            <input 
+              type="password" 
+              id="login-pass" 
+              name="password" 
+              class="login__input" 
+              required 
+              placeholder=" " 
+              autocomplete="current-password"
+              aria-label="Senha"
+            >
+            <label for="login-pass" class="login__label">Senha</label>
+
+            <button type="button" class="login__eye" id="login-eye" aria-label="Mostrar senha">
+              <i class="ri-eye-off-line"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- OPÇÕES -->
+        <div class="login__check">
+          <div class="login__check-group">
+            <input type="checkbox" id="login-check" class="login__check-input">
+            <label for="login-check" class="login__check-label">Lembrar-me</label>
+          </div>
+
+          <a href="page/recupera.html" class="login__forgot">Esqueceu a senha?</a>
+        </div>
+
+        <!-- BOTÃO DE LOGIN -->
+        <button type="submit" class="login__button">Entrar</button>
+
+        <p class="login__register">
+          Não tem uma conta?
+          <a href="page/cadastro.html">Cadastre-se</a>
+        </p>
+
+      </div>
+    </form>
+  </main>
+</body>
+</html>
